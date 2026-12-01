@@ -1,2 +1,5 @@
 # nebula-tools
-Lightweight TypeScript utilities and helpers (nebula-tools)
+
+Lightweight `TypeScript` utilities maintained by @pixeldevxo.
+
+- Focus: Building practical automation for small engineering teams.
